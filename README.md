@@ -1,6 +1,6 @@
 # Mareva
 
-The website for a 60-seat seafood restaurant and natural wine bar on Upper King Street in Charleston, SC. It has a menu people want to read, a booking path you can reach from anywhere, and the practical details done properly.
+The website for a 60-seat seafood restaurant and natural wine bar on Upper King Street in Charleston, SC. It has a menu written like the restaurant talks, a booking path you can reach from any page, and the practical details (hours, parking, allergies, private dining) where a guest looks for them.
 
 ![The hero film, then the tide-table menu sliding sideways with dishes rising through a WebGL ripple](docs/scroll.gif)
 
@@ -61,3 +61,5 @@ BASE=/mareva/ npm run build && npm run preview
 ## Credits
 
 The hero film is from Pexels (Pexels License), and the two Charleston landscapes are from Unsplash (Unsplash License). The dish, room, bar and dock images were art-directed for the site as one set in Google Flow. Every source is listed in [CREDITS.md](CREDITS.md).
+
+Designed and built by [Isaiah Bjorklund](https://isaiahbjork.com).

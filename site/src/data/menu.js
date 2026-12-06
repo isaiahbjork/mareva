@@ -30,8 +30,8 @@ export const offMenu = [
   { g: 'small', name: 'Crab rice', desc: 'Sundays only', price: '24' },
 ];
 
-// The three Sam is pouring hardest this week: shown with their flat label cards. Producers are invented
-// (names checked against real producers before use).
+// The three Sam is pouring hardest this week: shown with their flat label cards. Producer names were checked
+// against real producers before use.
 export const wines = [
   { slug: 'maree-basse', label: 'maree', producer: 'Domaine Guérineau-Pallu', name: 'Marée Basse', grape: 'Chenin Blanc', place: 'Anjou, Loire', year: '2023', bottle: '68', glass: '16', note: 'Wet stone and quince. Built for the raw bar.' },
   { slug: 'sal', label: 'sal', producer: 'Bodega Lumbre', name: 'Sal', grape: 'Listán Blanco', place: 'Tenerife, Canaries', year: '2024', bottle: '72', glass: '17', note: 'Volcanic ash, four hundred metres from the sea. Smoky, salty, bright.' },

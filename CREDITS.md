@@ -44,4 +44,4 @@ Seven dish images (shucker, crab, scallop, sardines, octopus, flan, tiramisu) ar
 
 ## Everything else
 - Logo mark (compass rose), icon set, oyster line drawing, tide chart, the three wine labels and the King Street map are hand-written SVG made for this site.
-- Mareva, its staff (Della Prioleau, Sam Okafor, Hannah, Luis, Dennis, Marisol) and the three featured producers (Domaine Guérineau-Pallu, Bodega Lumbre, Weingut Hollerbach) are invented; the producer names were searched before use to avoid real estates. The phone number uses the 555-01xx range. There are no reviews, ratings or press quotes on the site.
+- The staff names (Della Prioleau, Sam Okafor, Hannah, Luis, Dennis, Marisol) and the three featured producers (Domaine Guérineau-Pallu, Bodega Lumbre, Weingut Hollerbach) were written for the site; the producer names were searched before use so they don't match real estates. The phone number uses the 555-01xx range. There are no reviews, ratings or press quotes on the site.
