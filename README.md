@@ -41,11 +41,11 @@ Vite 8 (multi-page), vanilla JavaScript, GSAP 3 (ScrollTrigger, SplitText), Leni
 
 ## Performance
 
-Lighthouse 12.8, mobile, on the live home page (measured 2026-12-05):
+Lighthouse 12.8, mobile, on the live home page (measured 2026-12-06, median of three runs):
 
 | Performance | Accessibility | Best practices | SEO | LCP | TBT | CLS |
 |---|---|---|---|---|---|---|
-| 99 | 100 | 100 | 100 | 1.7 s | 30 ms | 0 |
+| 99 | 100 | 100 | 100 | 1.7 s | 10 ms | 0 |
 
 ## Run locally
 
