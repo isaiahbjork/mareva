@@ -4,6 +4,10 @@ The website for a 60-seat seafood restaurant and natural wine bar on Upper King 
 
 ![The hero film, then the tide-table menu sliding sideways with dishes rising through a WebGL ripple](docs/scroll.gif)
 
+**Case study (49 s)** · click the frame to play
+
+[![Mareva case study video, 49 seconds](docs/case-study-poster.jpg)](https://isaiahbjork.github.io/mareva/case-study.mp4)
+
 **Live site:** https://isaiahbjork.github.io/mareva/
 
 ## What's inside
