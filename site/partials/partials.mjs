@@ -133,7 +133,7 @@ export const footer = (page) => `<footer class="footer_component" id="footer">
           </form>
         </section>
         <div class="footer_bottom">
-          <p>© 2026 Mareva</p>
+          <p>© 2026 Mareva. Names and figures on this site are illustrative.</p>
           <p><a href="/menu.html">Full menu</a><a href="/credits.html">Photo credits</a></p>
         </div>
       </div>
