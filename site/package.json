@@ -1,0 +1,20 @@
+{
+  "name": "mareva",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4175",
+    "images": "node ../tools/images.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.30"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.0",
+    "vite": "^8.0.0"
+  }
+}

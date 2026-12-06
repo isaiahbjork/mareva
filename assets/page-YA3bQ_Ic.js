@@ -1,1 +1,0 @@
-import{a as e,n as t,r as n,t as r}from"./mobile-nav-DywErpCD.js";var i=matchMedia(`(prefers-reduced-motion: reduce)`).matches,a={reduce:i,scrollTo:(e,t={})=>window.scrollTo({top:(typeof e==`number`?e:e.getBoundingClientRect().top+scrollY)+(t.offset||0),behavior:i?`auto`:`smooth`})};document.querySelector(`[data-nav]`)?.classList.add(`is-solid`),e(),r(),n(a),t(a);

@@ -1,56 +1,32 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Photo credits · Mareva, Charleston</title>
-  <meta name="description" content="Photo and film credits for the Mareva website.">
-  <meta name="theme-color" content="#0D2A2E">
-  <link rel="icon" href="/mareva/favicon.svg" type="image/svg+xml">
-  <meta property="og:title" content="Mareva · Whatever the boats brought in">
-  <meta property="og:description" content="Seafood restaurant and natural wine bar, Upper King Street, Charleston SC.">
-  <meta property="og:image" content="https://isaiahbjork.github.io/mareva/img/og.jpg">
-  <link rel="preload" href="/mareva/fonts/gambetta-500.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="/mareva/assets/mobile-nav-DywErpCD.js"></script>
-  <script type="module" crossorigin src="/mareva/assets/page-YA3bQ_Ic.js"></script>
-  <link rel="stylesheet" crossorigin href="/mareva/assets/style-CEUjsBK4.css">
-</head>
-<body>
-<svg class="sprite" aria-hidden="true" focusable="false">
-  <symbol id="i-mark" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14.75" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 4.5 17.9 14.1 27.5 16 17.9 17.9 16 27.5 14.1 17.9 4.5 16 14.1 14.1Z" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/><path d="M16 4.5 17.9 14.1 16 16ZM27.5 16 17.9 17.9 16 16ZM16 27.5 14.1 17.9 16 16ZM4.5 16 14.1 14.1 16 16Z" fill="currentColor"/><path d="M16 1.25v2M16 28.75v2M1.25 16h2M28.75 16h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-5.5-5.5L19 12l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M20 12H5m5.5-5.5L5 12l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 20.5s-6.25-5.6-6.25-10.5a6.25 6.25 0 0 1 12.5 0c0 4.9-6.25 10.5-6.25 10.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.25" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
-  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7.2 4.25h2.3l1.4 3.9-1.9 1.3a10 10 0 0 0 5.55 5.55l1.3-1.9 3.9 1.4v2.3a2 2 0 0 1-2.15 2A15.3 15.3 0 0 1 5.2 6.4a2 2 0 0 1 2-2.15Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
-  <symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 9.5c2.25 0 2.25-2 4.5-2s2.25 2 4.5 2 2.25-2 4.5-2 2.25 2 4.5 2M3 15.5c2.25 0 2.25-2 4.5-2s2.25 2 4.5 2 2.25-2 4.5-2 2.25 2 4.5 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-  <symbol id="i-glass" viewBox="0 0 24 24"><path d="M7.75 3.75h8.5l-.4 5.1a3.86 3.86 0 0 1-7.7 0ZM12 12.75v7.5m-3.5 0h7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="4.25" y="9.25" width="15.5" height="10.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 9.25v10.5M4.25 13.25h15.5M12 9.25c-1.5-3.5-5.25-3.75-5.25-1.5 0 1.25 1.75 1.5 5.25 1.5Zm0 0c1.5-3.5 5.25-3.75 5.25-1.5 0 1.25-1.75 1.5-5.25 1.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
-  <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 16.25v2.5m14-2.5v2.5M4.25 16.25V12l1.9-4.5a1.5 1.5 0 0 1 1.4-.95h8.9a1.5 1.5 0 0 1 1.4.95l1.9 4.5v4.25ZM4.25 12h15.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="14" r=".9" fill="currentColor"/><circle cx="16" cy="14" r=".9" fill="currentColor"/></symbol>
-  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 7v10M15 7v10" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></symbol>
-  <symbol id="i-play" viewBox="0 0 24 24"><path d="M9 6.75v10.5L17.25 12Z" fill="currentColor" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/></symbol>
-  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 9h16M4 15h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-  <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 7h11M9 12h11M9 17h11M4.5 7h.5M4.5 12h.5M4.5 17h.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="4.25" y="5.75" width="15.5" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4.25 10.25h15.5M8.5 3.75v4M15.5 3.75v4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5.25" y="10.5" width="13.5" height="9.75" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8.25 10.5V7.75a3.75 3.75 0 0 1 7.5 0v2.75" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5.5 12.5 4 4 9-9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-</svg>
+// Shared chrome for every page (Webflow: the Navbar, Footer and Reservation drawer Symbols).
+// `page` is 'home' | 'menu' | 'credits'; links are root-relative and get the base path in the build.
+import { readFileSync } from 'node:fs';
 
-<a class="skip-link" href="#main">Skip to content</a>
-<div class="page-wrapper">
-  <header class="nav_component" data-nav>
+export const sprite = () => readFileSync(new URL('./sprite.html', import.meta.url), 'utf8');
+
+const HOURS = [
+  [1, 'Monday', 'Closed'], [2, 'Tuesday', '4 to 10 PM'], [3, 'Wednesday', '4 to 10 PM'], [4, 'Thursday', '4 to 10 PM'],
+  [5, 'Friday', '4 to 11 PM'], [6, 'Saturday', '4 to 11 PM'], [0, 'Sunday', '4 to 9 PM'],
+];
+export const hoursRows = () => HOURS.map(([d, name, h]) => `<tr data-days="${d}"><th scope="row">${name}</th><td>${h}</td></tr>`).join('\n');
+
+const links = (page) => {
+  const home = page === 'home';
+  return [
+    ['Menu', page === 'menu' ? '/menu.html' : home ? '#menu' : '/#menu', page === 'menu'],
+    ['Wine', page === 'menu' ? '/menu.html#wine' : home ? '#wine' : '/#wine', false],
+    ['Private dining', home ? '#private' : '/#private', false],
+    ['Visit', home ? '#visit' : '/#visit', false],
+  ];
+};
+
+export const nav = (page) => `<header class="nav_component" data-nav>
     <div class="padding-global">
       <div class="nav_container">
         <nav class="nav_menu" aria-label="Main">
-          <a href="/mareva/#menu" class="nav_link">Menu</a>
-          <a href="/mareva/#wine" class="nav_link">Wine</a>
-          <a href="/mareva/#private" class="nav_link">Private dining</a>
-          <a href="/mareva/#visit" class="nav_link">Visit</a>
+          ${links(page).map(([t, h, cur]) => `<a href="${h}" class="nav_link"${cur ? ' aria-current="page"' : ''}>${t}</a>`).join('\n          ')}
         </nav>
-        <a href="/mareva/" class="nav_brand" aria-label="Mareva, home">
+        <a href="/" class="nav_brand" aria-label="Mareva, home">
           <svg class="nav_mark" aria-hidden="true"><use href="#i-mark"/></svg>
           <span class="nav_wordmark">Mareva</span>
         </a>
@@ -61,29 +37,14 @@
         </div>
       </div>
     </div>
-  </header>
+  </header>`;
 
-  <main id="main" class="main-wrapper">
-    <header class="page_head">
-      <div class="padding-global"><div class="container-large">
-        <p class="text-style-mono is-brass">Upper King Street · Charleston</p>
-        <h1 class="heading-style-h2">Photo credits.</h1>
-        <p class="text-size-medium">The dish and dining-room images on this site were art-directed and generated for it, as one set. The harbour and marsh photographs and the hero film are free-license work from Unsplash and Pexels, colour-graded with the same grade. Thank you to the photographers below.</p>
-      </div></div>
-    </header>
-    <div class="padding-global"><div class="container-large">
-      <section class="menu_group credits_group" aria-label="Photographs and film">
-        <div class="menu_group-head"><h2 class="heading-style-h3">Photographs and film</h2><p class="text-style-italic">Each title links to the original.</p></div>
-        <div class="menu_list"><ul class="credits_list" role="list"><li><a href="https://unsplash.com/photos/bird-flying-over-harbor-in-charleston-N1a96oiUOrE" rel="noopener">Boats in a Charleston harbor at golden hour</a><span class="credits_by">John Gore</span><span class="credits_src text-style-mono">Unsplash</span></li><li><a href="https://unsplash.com/photos/sailboat-sails-on-the-sea-by-the-marsh-6iaTQpdiR-A" rel="noopener">Marsh grass in the foreground and a sailboat on the water</a><span class="credits_by">Joseph Corl</span><span class="credits_src text-style-mono">Unsplash</span></li><li><a href="https://www.pexels.com/video/person-opening-a-shell-of-mollusk-3780164/" rel="noopener">Opening an oyster (hero film)</a><span class="credits_by">Pexels contributor</span><span class="credits_src text-style-mono">Pexels</span></li></ul></div>
-      </section>
-    </div></div>
-  </main>
-  <footer class="footer_component" id="footer">
+export const footer = (page) => `<footer class="footer_component" id="footer">
     <div class="padding-global">
       <div class="container-large">
         <div class="footer_grid">
           <div class="footer_col footer_brand">
-            <a href="/mareva/" class="footer_word"><svg class="footer_mark" aria-hidden="true"><use href="#i-mark"/></svg>Mareva</a>
+            <a href="/" class="footer_word"><svg class="footer_mark" aria-hidden="true"><use href="#i-mark"/></svg>Mareva</a>
             <address class="footer_address">571 King Street<br>Charleston, SC 29403<br><a href="tel:+18435550187">(843) 555-0187</a></address>
             <p class="footer_aside">Upper King, between Spring and Cannon. Fourteen bar seats kept for walk-ins.</p>
           </div>
@@ -92,23 +53,14 @@
             <table class="footer_hours" data-hours>
               <caption class="visually-hidden">Opening hours</caption>
               <tbody>
-                <tr data-days="1"><th scope="row">Monday</th><td>Closed</td></tr>
-<tr data-days="2"><th scope="row">Tuesday</th><td>4 to 10 PM</td></tr>
-<tr data-days="3"><th scope="row">Wednesday</th><td>4 to 10 PM</td></tr>
-<tr data-days="4"><th scope="row">Thursday</th><td>4 to 10 PM</td></tr>
-<tr data-days="5"><th scope="row">Friday</th><td>4 to 11 PM</td></tr>
-<tr data-days="6"><th scope="row">Saturday</th><td>4 to 11 PM</td></tr>
-<tr data-days="0"><th scope="row">Sunday</th><td>4 to 9 PM</td></tr>
+                ${hoursRows()}
               </tbody>
             </table>
           </div>
           <nav class="footer_col" aria-label="Footer">
             <p class="footer_label text-style-mono">The house</p>
             <ul class="footer_links" role="list">
-              <li><a href="/mareva/#menu">Menu</a></li>
-              <li><a href="/mareva/#wine">Wine</a></li>
-              <li><a href="/mareva/#private">Private dining</a></li>
-              <li><a href="/mareva/#visit">Visit</a></li>
+              ${links(page).map(([t, h]) => `<li><a href="${h}">${t}</a></li>`).join('\n              ')}
               <li><button type="button" class="footer_gift-toggle" data-gift aria-expanded="false" aria-controls="gift">Gift cards</button></li>
             </ul>
           </nav>
@@ -182,14 +134,13 @@
         </section>
         <div class="footer_bottom">
           <p>© 2026 Mareva</p>
-          <p><a href="/mareva/menu.html">Full menu</a><a href="/mareva/credits.html">Photo credits</a></p>
+          <p><a href="/menu.html">Full menu</a><a href="/credits.html">Photo credits</a></p>
         </div>
       </div>
     </div>
-  </footer>
-</div>
+  </footer>`;
 
-<div class="reserve_overlay" data-reserve-overlay hidden></div>
+export const drawer = (page) => `<div class="reserve_overlay" data-reserve-overlay hidden></div>
 <div class="reserve_drawer" id="reserve" role="dialog" aria-modal="true" aria-labelledby="reserve-heading" hidden data-reserve data-lock-scroll data-lenis-prevent>
   <div class="reserve_head">
     <div>
@@ -246,7 +197,7 @@
     <div class="reserve_foot">
       <p class="reserve_summary" data-summary aria-live="polite">Table for 2</p>
       <button type="submit" class="button is-full" data-foot="1">Continue <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-      <a class="button is-full is-outline" href="/mareva/#private" data-foot="9" data-reserve-close hidden>Plan a private dinner <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="button is-full is-outline" href="${page === 'home' ? '#private' : '/#private'}" data-foot="9" data-reserve-close hidden>Plan a private dinner <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       <button type="submit" class="button is-full" data-foot="2" hidden>Confirm reservation</button>
       <button type="button" class="text-link reserve_back" data-foot="2" data-reserve-back hidden><svg class="icon" aria-hidden="true"><use href="#i-arrow-l"/></svg>Change the time or party</button>
       <button type="button" class="button is-full" data-foot="3" data-ics hidden><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg> Add to calendar</button>
@@ -254,7 +205,4 @@
       <p class="text-size-small is-muted" data-foot="1">Free to cancel up to four hours before. Walk-ins always welcome at the bar.</p>
     </div>
   </form>
-</div>
-
-</body>
-</html>
+</div>`;
