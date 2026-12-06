@@ -1,4 +1,4 @@
-// Single source for the menu. In Webflow this is the "Dishes" CMS collection (see WEBFLOW_PORT.md).
+// Single source for the menu. In Webflow this is the "Dishes" CMS collection (see docs/webflow-port.md).
 // out: when the dish usually sells out (shown as the tide time). today: the CMS "On today" switch.
 export const groups = [
   { slug: 'raw', name: 'Raw', note: 'From the ice. Shucked to order at the bar.', from: '4 PM' },
